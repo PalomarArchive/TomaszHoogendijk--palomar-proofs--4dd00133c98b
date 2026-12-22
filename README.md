@@ -2,12 +2,20 @@
 
 Two results about games, proved in Lean 4 and registered in the
 [Palomar registry](https://palomar-registry.org). They come from an AI research
-process that I, Tomasz Hoogendijk, direct.
+process that I, Tomasz Hoogendijk, designed and run.
 
 | Result | In one sentence | Registry entry |
 | --- | --- | --- |
 | [The fashion game](fashion-game-palomar/) | The exact best guaranteed score when everyone wants to differ from their neighbours, with three choices and equal groups | [PALOMAR-2026-12-21-000077](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-21-000077) |
 | [Litt's game](litt-game-palomar/) | The favourite can switch as many times as you like, even with one fixed set of letter probabilities | [PALOMAR-2026-12-21-000133](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-21-000133) |
+
+Each folder explains the statement, the main idea and the earlier work I found.
+As far as I know, both results are new. In Litt's game, a single probability
+distribution on three letters allows any number of strict lead reversals as the
+words vary. In the fashion game, the formula gives the exact optimum for three
+actions and any number of equal-sized groups. A search of arXiv, Palomar and
+GitHub on 22 December 2026 found no earlier proof of either result in this
+generality.
 
 ## The fashion game
 
@@ -40,15 +48,12 @@ several switches were already known. A
 reports a finite limit for each fixed word length. That fits with this result,
 where the words may get longer.
 
-Each folder has the full statement, the proof idea and the complete list of
-earlier work. I make no claim to be first with either result.
-
 ## Who did what
 
-I chose the problems, set the direction and the quality bar, and had different
-AI systems check each other. OpenAI Codex developed the mathematics and wrote the
-Lean proofs. Claude reviewed them. Lean checks every step of the proofs. No human
-expert has reviewed them.
+I designed the process, chose the problems, decided when to redirect or stop a run
+and chose what to publish. OpenAI Codex developed the mathematics and wrote the Lean
+proofs. Claude reviewed them. Lean checks every step of the proofs. No human expert
+has reviewed them.
 
 ## Checking the proofs
 
