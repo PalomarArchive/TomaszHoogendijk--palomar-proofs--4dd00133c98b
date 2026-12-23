@@ -1,0 +1,225 @@
+{
+  "version": "v0.4",
+  "project": {
+    "name": "Sums and differences of one set: |A − A| ≤ |A + A|^(4/3 − 1/912)",
+    "description": "For every finite set A with at least two elements in an abelian group, |A − A| ≤ |A + A|^(4/3 − 1/912). Here A + A is the set of sums a + b and A − A the set of differences a − b with a, b in A, and 4/3 − 1/912 = 405/304 ≈ 1.33224. Freiman and Pigarev proved the bound with exponent 4/3 in 1973. For finite nonempty sets of integers, the least exponent that always works is constant 3e of Tao's list of optimization constants, which on 23 December 2026 gives 4/3 as the best upper bound. The second theorem proves 1 ≤ C_3e ≤ 4/3 − 1/912 < 4/3. The proof uses Shannon entropy and conditionally independent copies of a random pair, chosen uniformly from one pair (a, b) for each difference. One collision between two equal sums gives a random translation that takes the sum of a random pair to another sum, and a translated-square inequality shows that near the exponent 4/3 this translation cannot have large entropy while revealing little about the sum.",
+    "authors": [
+      "Tomasz Hoogendijk"
+    ],
+    "responsible_maintainers": [
+      "Tomasz Hoogendijk"
+    ],
+    "license": "Apache-2.0"
+  },
+  "classification": {
+    "arxiv": [
+      "math.CO",
+      "math.NT"
+    ],
+    "msc2020": [
+      "11B13",
+      "11P70",
+      "94A17"
+    ]
+  },
+  "sources": [
+    {
+      "title": "An exponent below 4/3 for the differences of one set in terms of its sums",
+      "type": "original-proof",
+      "relationship": "other",
+      "note": "The written proof is PROOF.md in this package. The author published the same proof, with the same Lean development without the module system, in the lean-proofs repository on 23 December 2026. As far as the author knows, the result is new. A search of Tao's list and its pull requests, arXiv, Zenodo, Palomar and GitHub on 23 December 2026 found no upper bound below 4/3 for this question. Such a search cannot rule one out."
+    },
+    {
+      "title": "Optimization constants in mathematics (Tao's list), constant 3e",
+      "id": "https://teorth.github.io/optimizationproblems/constants/3e.html",
+      "type": "other",
+      "authors": [
+        "Damek Davis",
+        "Paata Ivanisvili",
+        "Terence Tao and contributors"
+      ],
+      "relationship": "background",
+      "note": "Defines constant 3e as the least exponent C with |A − A| ≤ |A + A|^C for all finite nonempty sets A of integers. IsAdmissible3e and C_3e follow this definition. On 23 December 2026 the page gives 4/3 as the best upper bound and about 1.2726 as the best lower bound."
+    },
+    {
+      "title": "Mathematical exploration and discovery at scale",
+      "id": "arXiv:2511.02864",
+      "type": "paper",
+      "authors": [
+        "Bogdan Georgiev",
+        "Javier Gómez-Serrano",
+        "Terence Tao",
+        "Adam Zsolt Wagner"
+      ],
+      "location": "Problem 6.43",
+      "relationship": "background",
+      "note": "States the problem behind constant 3e and names the 1973 paper as the source of the upper bound 4/3."
+    },
+    {
+      "title": "The relation between the invariants R and T",
+      "type": "paper",
+      "authors": [
+        "G. A. Freiman",
+        "V. P. Pigarev"
+      ],
+      "location": "Number-theoretic studies in the Markov spectrum and in the structural theory of set addition (Russian), Kalinin. Gos. Univ., Moscow, 1973, pp. 172–174",
+      "relationship": "background",
+      "note": "Proves the bound with exponent 4/3, which this result lowers. The author has not read the 1973 paper itself. The statement and the reference are taken from arXiv:1601.04146 (page 1), arXiv:2402.18297 (Section 4.5) and arXiv:2511.02864 (Problem 6.43). The second name is also spelled Pigaev, for example on Tao's list."
+    },
+    {
+      "title": "More differences than multiple sums",
+      "id": "arXiv:1601.04146",
+      "type": "paper",
+      "authors": [
+        "Imre Z. Ruzsa"
+      ],
+      "location": "Section 1",
+      "relationship": "background",
+      "note": "Quotes the 1973 result |A + A|^(3/4) ≤ |A − A| ≤ |A + A|^(4/3) and calls these the best exponents known."
+    },
+    {
+      "title": "A new bound on partial sum-sets and difference-sets, and applications to the Kakeya conjecture",
+      "id": "arXiv:math/9906097",
+      "type": "paper",
+      "authors": [
+        "Nets Hawk Katz",
+        "Terence Tao"
+      ],
+      "location": "Lemma 2.1; published as Bounds on arithmetic projections, and applications to the Kakeya conjecture, Math. Res. Lett. 6 (1999), 625–630",
+      "relationship": "background",
+      "note": "Lemma 2.1 counts chains of elements in which neighbours agree under given maps. The conditionally independent copies used here are the entropy form of that step."
+    },
+    {
+      "title": "Improved sum–difference inequalities in abelian groups",
+      "id": "https://hexagonmath.org/2610.00135v1",
+      "type": "paper",
+      "authors": [
+        "Logan J. Kleinwaks"
+      ],
+      "relationship": "background",
+      "note": "An entropy method for sums and differences of two sets. The proof here works with entropy and copies in the same way. The two-set bounds do not go below 4/3 for one set."
+    },
+    {
+      "title": "Certified upper bounds for two sum-difference exponents",
+      "id": "https://hexagonmath.org/2611.00469v1",
+      "type": "paper",
+      "authors": [
+        "Tejasvi Singh Tomar"
+      ],
+      "relationship": "background",
+      "note": "Entropy bounds for sums and differences of two sets. The proof here works with entropy and copies in the same way. The two-set bounds do not go below 4/3 for one set."
+    }
+  ],
+  "related_formalizations": [
+    {
+      "id": "https://github.com/TomaszHoogendijk/lean-proofs/tree/971534d0b65521265d9c0e97c42509d60aff6e57/freiman-pigarev",
+      "relationship": "adapts",
+      "note": "The same Lean proof by the same author, without Lean's module system. This package adds the module headers, moves the two theorems from Main.lean to Solution.lean and states the first one directly, for groups in every universe. The proofs are otherwise unchanged."
+    },
+    {
+      "id": "https://github.com/TomaszHoogendijk/lean-proofs/tree/971534d0b65521265d9c0e97c42509d60aff6e57/freiman-pigarev-reverse",
+      "relationship": "other",
+      "note": "The same author's Lean proof of the reverse direction, |A + A| ≤ |A − A|^(4/3 − 106/66495). The two proofs share six library files: Coords, DupTools, FinDist, Forms, PartCTools and Stages. Neither result uses the other."
+    },
+    {
+      "id": "https://github.com/carson-olaf/c3e-projected-semigroup-bound/tree/b11c5e3fc54dce67422aff1229b50216c36111f0",
+      "relationship": "independent",
+      "note": "PALOMAR-2026-12-02-000008, an explicit set that gives the lower bound C_3e > 1.2725583638973 for the same constant. No code from it is used here."
+    },
+    {
+      "id": "https://github.com/kleinwaks/sum-difference/tree/9bd88c1a14ecedc6ecc6d96eb6403a62d9fc0989",
+      "relationship": "independent",
+      "note": "PALOMAR-2026-09-30-000021, |X − Y| ≤ |X + Y|^1.4543 for two sets and a bound for constant 3a. No code from it is used here."
+    },
+    {
+      "id": "https://github.com/math-optimization-problems/c3a-ghr-constant/tree/968e7b3dc0107f28901fd45865b4f23006a2e84e",
+      "relationship": "independent",
+      "note": "PALOMAR-2026-12-16-000002 by G. Du, |X − Y| ≤ |X + Y|^1.439 for two sets and a bound for constant 3a. No code from it is used here."
+    },
+    {
+      "id": "https://github.com/tejasvi/sum-difference-exponents-lean/tree/114c718e574e31375b841bda28126bb6d7f699a4",
+      "relationship": "independent",
+      "note": "PALOMAR-2026-12-03-000080, upper bounds for constant 3b, the question for sums and differences along a set of pairs. No code from it is used here."
+    }
+  ],
+  "status": {
+    "scope": "Both theorems are proved in full: the bound for every finite set with at least two elements in any additive commutative group with decidable equality, and 1 ≤ C_3e ≤ 4/3 − 1/912 < 4/3 for constant 3e over finite nonempty sets of integers. Nothing is weakened relative to the written proof. The deliberate statement holes in Challenge are excluded from proof counts.",
+    "sorry_count": 0,
+    "sorry_in_definitions": 0,
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "main_results": [
+      {
+        "declaration": "FP.main_theorem",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json"
+      },
+      {
+        "declaration": "FP.C_3e_bounds",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json"
+      }
+    ]
+  },
+  "automation": {
+    "methods": [
+      {
+        "method": "agent",
+        "framework": "ChatGPT (OpenAI)",
+        "tool_setup": "ChatGPT found the proof and wrote it up (PROOF.md) in one long research chat on 23 December 2026.",
+        "prompting_notes": "Tomasz Hoogendijk chose the problem and decided when to redirect or stop the run."
+      },
+      {
+        "method": "agent",
+        "framework": "Claude Code (Anthropic)",
+        "tool_setup": "Claude proposed the problem while scouting and checked the written proof by hand. A second, independent Claude reading also found no gap. Claude wrote the Lean proof, its generator scripts and this Lean 4.37.1 package."
+      }
+    ],
+    "notes": "Tomasz Hoogendijk chose this problem from an AI-generated shortlist, directed the project and decided to publish the result. ChatGPT (OpenAI) found the proof. Claude (Anthropic) checked it and wrote the Lean proof and this package."
+  },
+  "review": {
+    "status": "agent-reviewed",
+    "reviewers": [
+      "Claude (Anthropic)"
+    ],
+    "notes": "Two separate Claude readings of the written proof found no gap; the second was independent and wrote its verdict before reading earlier notes. A separate Claude check rebuilt the Lean development from scratch, compared the statement with the written result and replayed every module with Lean's kernel. A local run of lake comparator with Lean's kernel, con-ron and NanoDa accepted both theorems; it is not Palomar's verification. No human mathematician has reviewed the proof."
+  },
+  "alignment": {
+    "namespace": "FP",
+    "statements": [
+      {
+        "source": "Main theorem: |A − A| ≤ |A + A|^(4/3 − 1/912)",
+        "lean": "FP.main_theorem",
+        "module": "Challenge",
+        "status": "proved",
+        "note": "The theorem quantifies over every type G with AddCommGroup and DecidableEq, in every universe, and every Finset A of G with at least two elements. A + A and A − A are Mathlib's pointwise sum and difference, and the right-hand side is a real power of the cardinality of A + A."
+      },
+      {
+        "source": "Constant 3e of Tao's list",
+        "lean": "FP.C_3e_bounds",
+        "module": "Challenge",
+        "status": "proved",
+        "note": "C_3e is the infimum of the exponents C with |A − A| ≤ |A + A|^C for all nonempty Finsets of integers, as on Tao's page. The theorem gives 1 ≤ C_3e ≤ 4/3 − 1/912 < 4/3."
+      }
+    ]
+  },
+  "fidelity": {
+    "divergences": "None known. Challenge.lean repeats the definitions IsAdmissible3e and C_3e of FreimanPigarev/Statement.lean, and the comparator checks that the two copies agree."
+  },
+  "acknowledgements": "Built on Lean 4 and Mathlib."
+}
