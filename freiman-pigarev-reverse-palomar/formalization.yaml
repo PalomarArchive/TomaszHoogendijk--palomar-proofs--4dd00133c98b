@@ -25,9 +25,14 @@
   "sources": [
     {
       "title": "An exponent below 4/3 for the sums of one set in terms of its differences",
-      "type": "original-proof",
-      "relationship": "other",
-      "note": "The written proof is PROOF.md in this package, in three parts. The author published the same proof, with the same Lean development without the module system, in the lean-proofs repository on 23 December 2026. As far as the author knows, the result is new. A search of Tao's list and its pull requests, arXiv, Zenodo, Palomar and GitHub on 23 December 2026 found no upper bound below 4/3 for this direction. Such a search cannot rule one out."
+      "id": "https://github.com/TomaszHoogendijk/lean-proofs/blob/971534d0b65521265d9c0e97c42509d60aff6e57/freiman-pigarev-reverse/PROOF.md",
+      "type": "other",
+      "authors": [
+        "Tomasz Hoogendijk"
+      ],
+      "location": "PROOF.md, Parts I to III",
+      "relationship": "formalizes",
+      "note": "The written proof that this package formalizes, by the same author. It was first published on 23 December 2026 in the lean-proofs repository, together with the Lean development listed under related_formalizations. PROOF.md in this package is a copy of it in which one link is written out in full. ChatGPT (OpenAI) found the proof, see automation. As far as the author knows, the result was new when it was published there. A search of Tao's list and its pull requests, arXiv, Zenodo, Palomar and GitHub on 23 December 2026 found no upper bound below 4/3 for this direction. Such a search cannot rule one out."
     },
     {
       "title": "Optimization constants in mathematics (Tao's list), constant 3e",
